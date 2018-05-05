@@ -18,7 +18,7 @@ xmlapi
   handlers
 ```
 
-Detailed description
+## Detailed description
 
 ### api
 This directory contains the processor index.php of the API requests and the directory handlers where the user can implement his handlers of the API requests.
