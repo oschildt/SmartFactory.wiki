@@ -1,8 +1,11 @@
 ## Structure 
 
 api
+
 -----handlers
+
 classes
+
 -----SmartFactory
 ----------Interfaces
 ----------DatabaseWorkers
