@@ -1,33 +1,21 @@
 ## Structure 
 
+```
 api
-
------handlers
-
+     handlers
 classes
-
------SmartFactory
-
-----------Interfaces
-
-----------DatabaseWorkers
-
-------------config
-
+     SmartFactory
+          Interfaces
+          DatabaseWorkers
+            config
 docs
-
 examples
-
 includes
-
-----SmartFactory
-
+    SmartFactory
 localization
-
 logs
-
 xmlapi
-
-----handlers
+    handlers
+```
 
 Detailed description
