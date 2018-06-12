@@ -7,7 +7,7 @@ classes
   SmartFactory
     Interfaces
     DatabaseWorkers
-      config
+config
 docs
 examples
 includes
