@@ -1,12 +1,13 @@
 # SmartFactory
 
-Small and simple PHP framework.
+- Small and simple PHP framework
+- With many useful tools and functions
+- Without overhead
+- Designed based on IoC
 
-With many useful tools and functions.
+### Requirements
 
-Without overhead.
-
-Designed based on IoC.
+PHP 7.2.x
 
 For more details see:
 
