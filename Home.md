@@ -7,7 +7,7 @@
 
 ### Requirements
 
-PHP 7.2.x
+- PHP 7.2.x
 
 For more details see:
 
