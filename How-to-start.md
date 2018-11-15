@@ -1,3 +1,24 @@
+### Installation
+
+```
+composer require smartfactory/smartfactory"
+```
+
+**composer.json**
+ 
+```
+{
+  ...
+
+  "require": {
+    "php": ">=7.2",
+    "smartfactory/smartfactory": ">=1.1.0"
+  }
+  
+  ...
+}
+```
+
 ### To get familiar with the SmartFactory do the following
 
 - Git-clone the demo application [SmartFactoryDemo](https://github.com/oschildt/SmartFactoryDemo).
