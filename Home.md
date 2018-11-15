@@ -1,6 +1,6 @@
 # SmartFactory
 
-- Small and simple PHP framework
+- Small and simple PHP library
 - With many useful tools and functions
 - Without overhead
 - Designed based on IoC
