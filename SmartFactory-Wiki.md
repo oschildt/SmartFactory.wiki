@@ -54,7 +54,7 @@ composer require smartfactory/smartfactory"
 
 7. Implement the API request handlers for JSON or XML requests if necessary.
 
-8. Add translation texts for your application over the *localization/edit.php* or directly into the JSON file *localization/texts.json*. Use the script localization/check.php to check your translations for duplicates and missing translations.
+8. Add translation texts for your application over the *localization/edit.php* or directly into the JSON file *localization/texts.json*. Use the script *localization/check.php* to check your translations for missing translations.
 
 ## Directory Structure 
 
